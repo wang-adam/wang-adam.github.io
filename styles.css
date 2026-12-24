@@ -740,7 +740,7 @@ section {
   .container { padding: 0 40px; }
   section { padding: 36px 0 48px; }
   .section-head { margin-bottom: 20px; gap: 10px 16px; }
-  .cover-content { padding: 48px 0 64px; }
+  .cover-content { padding: 1vh 0; }
   .cover-hero-flex {
     flex-direction: column-reverse;
     align-items: flex-start;
@@ -748,6 +748,7 @@ section {
     padding: 30px;
   }
   .cover-avatar {
+    height: 45vh;
     border-radius: 14px;
   }
   .about-layout {
