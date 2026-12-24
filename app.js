@@ -28,7 +28,6 @@ let touchEndX = 0;
 let touchEndY = 0;
 
 document.addEventListener('DOMContentLoaded', async () => {
-  document.getElementById('footerYear').textContent = new Date().getFullYear();
   initPondSimulation();
   setupEventListeners();
   routeFromHash(false);
@@ -62,11 +61,6 @@ function setActiveView(viewName) {
     const el = document.getElementById(`view-${v}`);
     if (el) el.classList.toggle('hidden', v !== targetView);
   });
-
-  const footer = document.getElementById('siteFooter');
-  if (footer) {
-    footer.classList.toggle('hidden', targetView === 'cover');
-  }
 
   const activeNavKey = targetView === 'album' ? 'portfolio' : targetView;
   document.querySelectorAll('[data-nav]').forEach(el => {
@@ -367,7 +361,6 @@ function updateLightboxContent() {
 
   document.getElementById('lbCounter').textContent = `${currentLightboxIdx + 1} / ${lightboxPhotos.length}`;
   const caption = [photo.albumTitle, photo.title].filter(Boolean).join(' — ');
-  document.getElementById('lbTitle').textContent = caption;
   preloadAdjacentPhotos();
 }
 

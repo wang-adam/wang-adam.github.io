@@ -70,7 +70,7 @@ img {
   max-width: var(--max-w);
   width: 100%;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 40px;
 }
 
 /* Header */
@@ -180,6 +180,27 @@ nav a.active {
   background: var(--bg);
 }
 
+/* Vertically Centered Views (About, Contact, Album) */
+#view-about,
+#view-contact,
+#view-album {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#view-about > section,
+#view-contact > section,
+#view-album > section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+#view-album > section {
+  align-items: flex-start;
+}
+
 .cover-bg {
   position: absolute;
   inset: 0;
@@ -229,7 +250,7 @@ nav a.active {
 .cover-hero-flex {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-evenly;
   gap: 48px;
 }
 
@@ -242,7 +263,7 @@ nav a.active {
 
 
 .cover-avatar {
-  height: clamp(220px, 28vw, 340px);
+  height: clamp(220px, 60vh, 1000px);
   border-radius: 10px;
   object-fit: cover;
   display: block;
@@ -455,17 +476,20 @@ section {
 /* About & Contact */
 .about-layout {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
+  justify-content: space-evenly;
   gap: 36px;
 }
 
 .about-avatar {
-  width: 160px;
-  height: 200px;
-  flex-shrink: 0;
+  height: clamp(220px, 30vh, 600px);
+  border-radius: 10px;
   object-fit: cover;
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
   background: var(--surface);
-  border: 1px solid var(--border);
+  transition: transform 0.3s ease;
 }
 
 .text-section p {
@@ -607,22 +631,6 @@ section {
   color: #f87171;
 }
 
-/* Footer */
-footer {
-  border-top: 1px solid var(--border);
-  padding: 28px 0;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
 /* Lightbox */
 .lightbox {
   position: fixed;
@@ -729,7 +737,7 @@ footer {
 }
 
 @media (max-width: 720px) {
-  .container { padding: 0 16px; }
+  .container { padding: 0 40px; }
   section { padding: 36px 0 48px; }
   .section-head { margin-bottom: 20px; gap: 10px 16px; }
   .cover-content { padding: 48px 0 64px; }
@@ -746,10 +754,10 @@ footer {
     flex-direction: column;
     gap: 20px;
   }
-  .about-avatar {
+  /* .about-avatar {
     width: 120px;
     height: 150px;
-  }
+  } */
   .folder-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px 14px;

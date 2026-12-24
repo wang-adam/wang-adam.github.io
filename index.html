@@ -53,13 +53,6 @@
   <main>
     <!-- Cover Landing Page -->
     <div id="view-cover" class="page-view cover-view">
-      <img
-        class="cover-bg"
-        src="https://pub-36c21654b21d4cc2878fb2a96b61add5.r2.dev/site/cover.webp"
-        alt=""
-        aria-hidden="true"
-        onerror="this.style.display='none'; this.parentElement.classList.add('no-cover-img');"
-      />
       <div class="cover-overlay" aria-hidden="true"></div>
       <canvas id="pondCanvas" class="pond-canvas" aria-hidden="true"></canvas>
 
@@ -76,7 +69,7 @@
           <div class="cover-avatar-container">
             <img
               class="cover-avatar"
-              src="https://pub-36c21654b21d4cc2878fb2a96b61add5.r2.dev/site/7A0A8694.jpg"
+              src="https://pub-36c21654b21d4cc2878fb2a96b61add5.r2.dev/site/7A0A5990.CR3.jpg"
               alt="Adam Wang"
               loading="eager"
             />
@@ -169,6 +162,14 @@
               <a href="#contact" class="btn-secondary" onclick="navigateTo('contact', event)">Let's chat</a>
             </div>
           </div>
+          <div class="cover-avatar-container">
+            <img
+              class="about-avatar"
+              src="https://pub-36c21654b21d4cc2878fb2a96b61add5.r2.dev/site/7A0A8694.jpg"
+              alt="Adam Wang"
+              loading="eager"
+            />
+          </div>
         </div>
       </section>
     </div>
@@ -222,12 +223,6 @@
     </div>
   </main>
 
-  <footer id="siteFooter" class="hidden">
-    <div class="container footer-inner">
-      <span>&copy; <span id="footerYear"></span> Adam Wang</span>
-      <span>Seattle, WA</span>
-    </div>
-  </footer>
 
   <!-- Lightbox -->
   <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
@@ -244,8 +239,6 @@
       <img id="lbImage" src="" alt="" />
       <button class="lb-nav lb-next" onclick="nextPhoto()" aria-label="Next photo">&rarr;</button>
     </div>
-
-    <div id="lbTitle" class="lb-caption"></div>
   </div>
 
   <script src="pond.js" defer></script>
