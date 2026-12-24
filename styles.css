@@ -438,13 +438,13 @@ section {
 
 /* Masonry Grid */
 .masonry {
-  columns: 3 280px;
-  column-gap: 16px;
+  columns: 4 200px;
+  column-gap: 20px;
 }
 
 .photo-item {
   break-inside: avoid;
-  margin-bottom: 16px;
+  margin-bottom: 20px;
   background: var(--surface);
   cursor: zoom-in;
   overflow: hidden;
@@ -764,10 +764,10 @@ section {
     gap: 24px 14px;
   }
   .masonry {
-    columns: 1;
+    columns: 2 100px;
     column-gap: 12px;
   }
-  .photo-item { margin-bottom: 14px; }
+  .photo-item { margin-bottom: 12px; }
   .lb-stage { padding-bottom: 52px; }
   .lb-stage img { max-width: 100%; }
   .lb-nav {
