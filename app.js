@@ -360,7 +360,6 @@ function updateLightboxContent() {
   if (img.complete) { img.style.opacity = '1'; }
 
   document.getElementById('lbCounter').textContent = `${currentLightboxIdx + 1} / ${lightboxPhotos.length}`;
-  const caption = [photo.albumTitle, photo.title].filter(Boolean).join(' — ');
   preloadAdjacentPhotos();
 }
 
